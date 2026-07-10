@@ -1,10 +1,13 @@
-Rent Check / 租房验收宝 - Static Website Package (Version 2)
+Rent Check website - English UI screenshot version
 
-Changes in this version:
-- Replaced the header placeholder with the actual app logo cropped from the app screenshots
-- Masked sensitive information in public screenshots (phone numbers, addresses, room number, emails, etc.)
-- Replaced the hero video with a static screenshot to avoid exposing private details in the demo
+Upload all files in this folder to the GitHub Pages repository root:
+- index.html
+- support.html
+- privacy.html
+- style.css
+- assets/
 
-Suggested URLs for App Store Connect after you publish the site:
-- Support URL: /support.html
-- Privacy Policy URL: /privacy.html
+Keep the existing public URLs unchanged:
+- https://wchaojim.github.io/rent-check-site/
+- https://wchaojim.github.io/rent-check-site/support.html
+- https://wchaojim.github.io/rent-check-site/privacy.html
